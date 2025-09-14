@@ -1,1 +1,2 @@
 Line1 to be edited
+Line1 is editted in conflict branch
